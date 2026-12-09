@@ -20,7 +20,7 @@ export default async function PostOpenGraphImage({ params }: { params: Promise<{
         </div>
         <div style={{ display: 'flex', flexDirection: 'column' }}>
           <div style={{ fontSize: title.length > 40 ? 60 : 80, letterSpacing: -2, lineHeight: 1.05 }}>{title}</div>
-          <div style={{ display: 'flex', width: 96, height: 4, marginTop: 32, background: '#7c4dbf' }} />
+          <div style={{ display: 'flex', width: 96, height: 4, marginTop: 32, background: '#b23a4a' }} />
         </div>
         <div style={{ display: 'flex', fontSize: 24, color: '#a4a7ad' }}>{post?.excerpt?.slice(0, 90) ?? ''}</div>
       </div>

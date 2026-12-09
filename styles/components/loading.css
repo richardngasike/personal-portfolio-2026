@@ -6,7 +6,7 @@
   height: 2px;
   width: 0;
   z-index: 100;
-  background: var(--accent-strong, #7c4dbf);
+  background: var(--accent-strong, #9e2a3c);
   box-shadow: 0 0 8px rgba(176, 138, 53, 0.5);
   opacity: 0;
   pointer-events: none;

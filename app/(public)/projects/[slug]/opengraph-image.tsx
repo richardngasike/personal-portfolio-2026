@@ -32,7 +32,7 @@ export default async function ProjectOpenGraphImage({ params }: { params: Promis
         </div>
         <div style={{ display: 'flex', flexDirection: 'column' }}>
           <div style={{ fontSize: title.length > 22 ? 84 : 112, letterSpacing: -3, lineHeight: 1 }}>{title}</div>
-          <div style={{ display: 'flex', width: 96, height: 4, marginTop: 36, background: '#7c4dbf' }} />
+          <div style={{ display: 'flex', width: 96, height: 4, marginTop: 36, background: '#b23a4a' }} />
         </div>
         <div style={{ display: 'flex', fontSize: 26, color: '#a4a7ad' }}>{stack}</div>
       </div>

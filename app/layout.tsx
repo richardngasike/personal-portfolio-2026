@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
-import '@fontsource-variable/newsreader';
+import '@fontsource-variable/fraunces';
 import '@fontsource-variable/instrument-sans';
 import '@/styles/variables.css';
 import '@/styles/globals.css';

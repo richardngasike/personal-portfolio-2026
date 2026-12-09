@@ -19,11 +19,11 @@
   --line-strong: #c4c0b6;
   --line-dark: rgba(255, 255, 255, 0.12);
 
-  /* Accent: refined plum-violet. --gold on dark surfaces, --gold-ink for text on light. */
-  --gold: #7c4dbf;
-  --gold-soft: #9d74d6;
-  --gold-ink: #5f2e93;
-  --gold-wash: rgba(124, 77, 191, 0.14);
+  /* Accent: refined maroon. --gold on dark surfaces, --gold-ink for text on light. */
+  --gold: #9e2a3c;
+  --gold-soft: #c05063;
+  --gold-ink: #7a1f2b;
+  --gold-wash: rgba(158, 42, 60, 0.14);
 
   /* Feedback */
   --success: #2f6b4a;
@@ -33,7 +33,7 @@
   --info-wash: #e8ecf1;
 
   /* Type */
-  --font-display: 'Newsreader Variable', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-display: 'Fraunces Variable', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
   --font-sans: 'Instrument Sans Variable', 'Helvetica Neue', Arial, sans-serif;
   --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 
@@ -78,28 +78,28 @@
    switches <html data-theme="dark">. The admin does not use these. */
 
 .site {
-  --bg: #fbfaf7;
+  --bg: #f3ede3;
   --surface: #ffffff;
-  --surface-2: #f0eee8;
-  --text: #13161a;
-  --text-2: #3b3f46;
-  --muted: #666a71;
-  --border: #e4e2dc;
-  --border-strong: #cbc8bf;
-  --accent: #5f2e93;
-  --accent-strong: #7c4dbf;
-  --accent-wash: rgba(124, 77, 191, 0.12);
-  /* The cover and closing band stay dark in both themes. */
-  --band-bg: #101317;
-  --band-surface: #1a1e24;
-  --band-text: #f4f2ec;
-  --band-muted: #a4a7ad;
+  --surface-2: #ece3d4;
+  --text: #241a1b;
+  --text-2: #4b403a;
+  --muted: #72665d;
+  --border: #ded4c5;
+  --border-strong: #c3b7a4;
+  --accent: #7a1f2b;
+  --accent-strong: #9e2a3c;
+  --accent-wash: rgba(158, 42, 60, 0.12);
+  /* The cover and closing band carry the wine colour in both themes. */
+  --band-bg: #6d1f2c;
+  --band-surface: #7d2634;
+  --band-text: #f6ede3;
+  --band-muted: #d6b2b6;
   --band-border: rgba(255, 255, 255, 0.12);
-  --blob: #e4d8f2;
-  --btn-bg: #13161a;
+  --blob: #ffffff;
+  --btn-bg: #6d1f2c;
   --btn-text: #ffffff;
-  --btn-hover: #2c3138;
-  --header-bg: #ffffff;
+  --btn-hover: #8b2231;
+  --header-bg: #f3ede3;
   --card-shadow: 0 1px 2px rgba(11, 14, 18, 0.04), 0 10px 28px rgba(11, 14, 18, 0.06);
 
   min-height: 100vh;
@@ -109,24 +109,24 @@
 }
 
 [data-theme='dark'] .site {
-  --bg: #0c0f12;
-  --surface: #14181d;
-  --band-bg: #14181d;
-  --band-surface: #1d2228;
-  --surface-2: #1e2329;
-  --text: #f2f1ee;
+  --bg: #17100f;
+  --surface: #1f1613;
+  --band-bg: #5e1a25;
+  --band-surface: #6d1f2c;
+  --surface-2: #271b18;
+  --text: #f4ede7;
   --text-2: #d0d1d3;
   --muted: #9da0a6;
   --border: rgba(255, 255, 255, 0.1);
   --border-strong: rgba(255, 255, 255, 0.24);
-  --accent: #c3a8ef;
-  --accent-strong: #a98fe0;
-  --accent-wash: rgba(167, 139, 224, 0.16);
-  --blob: #2e2640;
-  --btn-bg: #f2f1ee;
-  --btn-text: #13161a;
-  --btn-hover: #ffffff;
-  --header-bg: #0c0f12;
+  --accent: #e8a0aa;
+  --accent-strong: #d98a95;
+  --accent-wash: rgba(216, 138, 149, 0.16);
+  --blob: #2e1a1d;
+  --btn-bg: #8b2231;
+  --btn-text: #ffffff;
+  --btn-hover: #a12b3a;
+  --header-bg: #17100f;
   --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 28px rgba(0, 0, 0, 0.35);
   --danger: #ec9089;
   --danger-wash: rgba(236, 144, 137, 0.12);

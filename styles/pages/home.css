@@ -277,3 +277,79 @@
     text-align: left;
   }
 }
+
+/* Hero as a wine band, matching the closing section: full-bleed colour,
+   white type, and an inverted white primary button. Scoped to .hero so the
+   shared .eyebrow/.lead/.display/.btn classes are unchanged elsewhere. */
+.hero {
+  background: var(--band-bg);
+  color: var(--band-text);
+  padding-bottom: clamp(2.5rem, 1.5rem + 4vw, 5rem);
+}
+
+.hero .eyebrow {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.hero .display {
+  color: #ffffff;
+}
+
+.hero .lead {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.hero .btn--primary {
+  background: #ffffff;
+  color: var(--band-bg);
+  border-color: #ffffff;
+}
+
+.hero .btn--primary:hover {
+  background: rgba(255, 255, 255, 0.88);
+  border-color: rgba(255, 255, 255, 0.88);
+}
+
+.hero .btn--outline {
+  background: transparent;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.hero .btn--outline:hover {
+  border-color: #ffffff;
+}
+
+.hero__disciplines {
+  color: rgba(255, 255, 255, 0.9);
+  border-block-color: rgba(255, 255, 255, 0.22);
+}
+
+.hero__disciplines li + li {
+  border-left-color: rgba(255, 255, 255, 0.22);
+}
+
+.hero__disciplines svg {
+  color: #ffffff;
+}
+
+/* Gentle continuous bounce for the hero figure — the blob and portrait float
+   together. Entrance rise runs first, then the loop takes over. Off for
+   visitors who prefer reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .hero__figure {
+    animation:
+      hero-rise 700ms var(--ease) both,
+      blob-bounce 3s ease-in-out 900ms infinite;
+  }
+}
+
+@keyframes blob-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-18px);
+  }
+}
