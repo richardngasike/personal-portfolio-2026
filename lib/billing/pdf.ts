@@ -6,7 +6,7 @@ import { amountInWords } from './words';
 import { KIND_LABELS, STATUS_LABELS, type BillingDocument, type Issuer } from './types';
 
 // The downloadable PDF, matching the on-screen document and Richard's formal
-// template: red accents, grey panels, a numbered deliverables table, amount
+// template: maroon accents, grey panels, a numbered deliverables table, amount
 // in words, banking details and a signature page.
 
 const A4 = { width: 595.28, height: 841.89 };
@@ -17,7 +17,7 @@ const WIDTH = RIGHT - MARGIN;
 const INK = rgb(0.1, 0.1, 0.1);
 const BODY = rgb(0.2, 0.2, 0.2);
 const SOFT = rgb(0.42, 0.42, 0.42);
-const RED = rgb(0.753, 0.224, 0.169);
+const RED = rgb(0.478, 0.122, 0.169);
 const WHITE = rgb(1, 1, 1);
 const PANEL = rgb(0.957, 0.957, 0.957);
 const PANEL_LINE = rgb(0.886, 0.886, 0.886);
