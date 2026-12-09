@@ -27,12 +27,12 @@ export default async function OpenGraphImage() {
           color: '#ffffff',
         }}
       >
-        <div style={{ display: 'flex', width: 96, height: 4, background: '#c9a045' }} />
+        <div style={{ display: 'flex', width: 96, height: 4, background: '#7c4dbf' }} />
         <div style={{ display: 'flex', flexDirection: 'column' }}>
           <div style={{ fontSize: 88, letterSpacing: -2, lineHeight: 1.05 }}>{name}</div>
           <div style={{ marginTop: 24, fontSize: 36, color: '#b4b6ba' }}>{headline}</div>
         </div>
-        <div style={{ display: 'flex', fontSize: 26, color: '#c9a045', letterSpacing: 4 }}>
+        <div style={{ display: 'flex', fontSize: 26, color: '#7c4dbf', letterSpacing: 4 }}>
           {profile.location ? profile.location.toUpperCase() : 'RICHARDNGASIKE.CO.KE'}
         </div>
       </div>

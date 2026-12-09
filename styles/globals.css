@@ -80,7 +80,7 @@ dd {
 
 ::selection {
   background: var(--gold);
-  color: var(--ink-950);
+  color: #ffffff;
 }
 
 .container {
